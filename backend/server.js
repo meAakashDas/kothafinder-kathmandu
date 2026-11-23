@@ -6,6 +6,7 @@ import { initDb } from "./src/config/initDb.js";
 import logger from "./src/middleware/logger.js";
 import notFound from "./src/middleware/notFound.js";
 import errorHandler from "./src/middleware/errorHandler.js";
+import authRoutes from "./src/routes/authRoutes.js";
 
 const app = express();
 const PORT = Number(process.env.PORT) || 8000;
@@ -42,6 +43,8 @@ app.get("/api/health", (req, res) => {
     message: "Server is healthy",
   });
 });
+
+app.use("/api/auth", authRoutes);
 
 app.use(notFound);
 app.use(errorHandler);

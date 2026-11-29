@@ -7,6 +7,10 @@ import logger from "./src/middleware/logger.js";
 import notFound from "./src/middleware/notFound.js";
 import errorHandler from "./src/middleware/errorHandler.js";
 import authRoutes from "./src/routes/authRoutes.js";
+import roomRoutes from "./src/routes/roomRoute.js";
+import savedRoomRoutes from "./src/routes/savedRoomRoutes.js";
+import inquiryRoutes from "./src/routes/inquiryRoutes.js";
+import adminRoutes from "./src/routes/adminRoutes.js";
 
 const app = express();
 const PORT = Number(process.env.PORT) || 8000;
@@ -45,6 +49,10 @@ app.get("/api/health", (req, res) => {
 });
 
 app.use("/api/auth", authRoutes);
+app.use("/api/rooms", roomRoutes);
+app.use("/api/saved", savedRoomRoutes);
+app.use("/api/inquiries", inquiryRoutes);
+app.use("/api/admin", adminRoutes);
 
 app.use(notFound);
 app.use(errorHandler);

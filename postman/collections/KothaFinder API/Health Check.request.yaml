@@ -1,0 +1,5 @@
+$kind: http-request
+name: Health Check
+url: http://localhost:8000/api/health
+method: GET
+order: 200

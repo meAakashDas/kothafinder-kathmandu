@@ -1,0 +1,15 @@
+$kind: http-request
+name: Respond Inquiry
+url: http://localhost:8000/api/inquiries/1
+method: PATCH
+headers:
+  Content-Type: application/json
+  Authorization: "Bearer {{token}}"
+body:
+  type: json
+  content: |
+    {
+      "status": "accepted",
+      "owner_reply": "You are welcome to visit at 11:00 AM. Please call when you reach Shankhamul Chowk."
+    }
+order: 2300

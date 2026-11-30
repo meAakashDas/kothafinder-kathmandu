@@ -1,0 +1,9 @@
+$kind: http-request
+name: Filter Baneshwor Under 20000
+url: http://localhost:8000/api/rooms
+method: GET
+queryParams:
+  area: New Baneshwor
+  maxRent: "20000"
+  sort: rent_asc
+order: 1000

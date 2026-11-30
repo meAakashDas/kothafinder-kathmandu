@@ -1,0 +1,7 @@
+$kind: http-request
+name: Get Saved Rooms
+url: http://localhost:8000/api/saved
+method: GET
+headers:
+  Authorization: "Bearer {{token}}"
+order: 1700

@@ -1,0 +1,14 @@
+$kind: http-request
+name: Login Owner
+url: http://localhost:8000/api/auth/login
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+      "email": "sita.owner@ktmrooms.com",
+      "password": "Owner@12345"
+    }
+order: 500

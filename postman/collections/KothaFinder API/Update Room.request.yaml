@@ -1,0 +1,29 @@
+$kind: http-request
+name: Update Room
+url: http://localhost:8000/api/rooms/1
+method: PUT
+headers:
+  Content-Type: application/json
+  Authorization: "Bearer {{token}}"
+body:
+  type: json
+  content: |
+    {
+      "title": "Sunny 1BHK Apartment near Shankhamul Park",
+      "area": "New Baneshwor",
+      "address": "Shankhamul Marg, Ward 31, New Baneshwor",
+      "nearby_landmark": "Near Everest College & Ace Institute of Management",
+      "room_type": "1BHK",
+      "monthly_rent": 18500,
+      "deposit": 18500,
+      "estimated_utilities": 1800,
+      "water_supply": "24/7",
+      "parking": "Bike",
+      "furnished": true,
+      "wifi_available": true,
+      "attached_bathroom": true,
+      "kitchen_available": true,
+      "description": "Bright second-floor 1BHK unit with separate bedroom, modular kitchen slab, solar hot water, and quiet residential surroundings.",
+      "image_url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80"
+    }
+order: 1400

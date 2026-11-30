@@ -1,0 +1,17 @@
+$kind: http-request
+name: Register Seeker
+url: http://localhost:8000/api/auth/register
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+      "name": "Nabin Maharjan",
+      "email": "nabin.seeker@ktmrooms.com",
+      "password": "Password@123",
+      "phone": "9841234567",
+      "role": "seeker"
+    }
+order: 300

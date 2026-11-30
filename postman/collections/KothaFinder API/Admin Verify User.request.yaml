@@ -1,0 +1,14 @@
+$kind: http-request
+name: Admin Verify User
+url: http://localhost:8000/api/admin/users/3/verify
+method: PATCH
+headers:
+  Content-Type: application/json
+  Authorization: "Bearer {{token}}"
+body:
+  type: json
+  content: |
+    {
+      "is_verified": true
+    }
+order: 2800

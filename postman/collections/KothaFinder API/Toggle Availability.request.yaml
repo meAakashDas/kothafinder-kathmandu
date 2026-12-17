@@ -1,0 +1,14 @@
+$kind: http-request
+name: Toggle Availability
+url: http://localhost:8000/api/rooms/1/availability
+method: PATCH
+headers:
+  Content-Type: application/json
+  Authorization: "Bearer {{token}}"
+body:
+  type: json
+  content: |
+    {
+      "is_available": false
+    }
+order: 1500

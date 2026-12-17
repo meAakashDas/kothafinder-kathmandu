@@ -1,0 +1,5 @@
+$kind: http-request
+name: Get Room By ID
+url: http://localhost:8000/api/rooms/1
+method: GET
+order: 1100

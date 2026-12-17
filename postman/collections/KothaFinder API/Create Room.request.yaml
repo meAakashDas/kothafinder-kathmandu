@@ -1,0 +1,29 @@
+$kind: http-request
+name: Create Room
+url: http://localhost:8000/api/rooms
+method: POST
+headers:
+  Content-Type: application/json
+  Authorization: "Bearer {{token}}"
+body:
+  type: json
+  content: |
+    {
+      "title": "Sunlit 1BHK near Patan Dhoka Gate",
+      "area": "Lalitpur (Patan)",
+      "address": "Patan Dhoka Road, Ward 9, Lalitpur",
+      "nearby_landmark": "3 min walk from Patan Dhoka Bus Stop",
+      "room_type": "1BHK",
+      "monthly_rent": 16500,
+      "deposit": 16500,
+      "estimated_utilities": 1500,
+      "water_supply": "24/7",
+      "parking": "Bike",
+      "furnished": true,
+      "wifi_available": true,
+      "attached_bathroom": true,
+      "kitchen_available": true,
+      "description": "Newly painted first-floor 1BHK with south-facing windows, reliable municipal water, and quiet courtyard access.",
+      "image_url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80"
+    }
+order: 1300

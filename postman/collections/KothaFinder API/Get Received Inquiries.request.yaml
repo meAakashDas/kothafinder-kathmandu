@@ -1,0 +1,7 @@
+$kind: http-request
+name: Get Received Inquiries
+url: http://localhost:8000/api/inquiries/received
+method: GET
+headers:
+  Authorization: "Bearer {{token}}"
+order: 2200

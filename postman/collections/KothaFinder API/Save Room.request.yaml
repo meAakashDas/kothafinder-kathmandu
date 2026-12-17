@@ -1,0 +1,7 @@
+$kind: http-request
+name: Save Room
+url: http://localhost:8000/api/saved/1
+method: POST
+headers:
+  Authorization: "Bearer {{token}}"
+order: 1800

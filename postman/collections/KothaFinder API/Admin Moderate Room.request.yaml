@@ -1,0 +1,15 @@
+$kind: http-request
+name: Admin Moderate Room
+url: http://localhost:8000/api/admin/rooms/9/moderate
+method: PATCH
+headers:
+  Content-Type: application/json
+  Authorization: "Bearer {{token}}"
+body:
+  type: json
+  content: |
+    {
+      "status": "approved",
+      "admin_note": "Listing details and water schedule verified."
+    }
+order: 2600

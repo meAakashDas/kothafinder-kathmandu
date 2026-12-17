@@ -1,0 +1,14 @@
+$kind: http-request
+name: Login Seeker
+url: http://localhost:8000/api/auth/login
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+      "email": "student@ktmrooms.com",
+      "password": "Seeker@12345"
+    }
+order: 600

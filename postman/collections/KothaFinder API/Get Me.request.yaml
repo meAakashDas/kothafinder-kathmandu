@@ -1,0 +1,7 @@
+$kind: http-request
+name: Get Me
+url: http://localhost:8000/api/auth/me
+method: GET
+headers:
+  Authorization: "Bearer {{token}}"
+order: 700

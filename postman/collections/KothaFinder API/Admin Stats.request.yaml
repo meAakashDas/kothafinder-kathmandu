@@ -1,0 +1,7 @@
+$kind: http-request
+name: Admin Stats
+url: http://localhost:8000/api/admin/stats
+method: GET
+headers:
+  Authorization: "Bearer {{token}}"
+order: 2400

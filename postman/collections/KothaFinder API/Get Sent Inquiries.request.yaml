@@ -1,0 +1,7 @@
+$kind: http-request
+name: Get Sent Inquiries
+url: http://localhost:8000/api/inquiries/sent
+method: GET
+headers:
+  Authorization: "Bearer {{token}}"
+order: 2100

@@ -9,9 +9,9 @@ import Button from "../components/ui/Button.jsx";
 import Alert from "../components/ui/Alert.jsx";
 
 const DEMO_ACCOUNTS = [
-  { role: "Seeker", email: "student@ktmrooms.com" },
-  { role: "Owner", email: "sita.owner@ktmrooms.com" },
-  { role: "Admin", email: "admin@ktmrooms.com" },
+  { role: "Seeker", email: "student@ktmrooms.com", password: "Seeker@12345" },
+  { role: "Owner", email: "sita.owner@ktmrooms.com", password: "Owner@12345" },
+  { role: "Admin", email: "admin@ktmrooms.com", password: "Admin@12345" },
 ];
 
 function getDefaultDestination(role) {
@@ -126,25 +126,31 @@ export default function Login() {
 
         <div className="rounded-xl bg-surface-muted border border-border p-3.5 text-xs text-ink-secondary">
           <p className="font-semibold text-ink mb-2">
-            Demo account emails for testing:
+            Demo accounts for testing (click to autofill):
           </p>
-          <ul className="space-y-1.5">
+          <ul className="space-y-2">
             {DEMO_ACCOUNTS.map((account) => (
               <li
                 key={account.email}
-                className="flex items-center justify-between gap-2"
+                className="flex flex-wrap items-center justify-between gap-2"
               >
                 <span className="font-medium text-ink-muted">
                   {account.role}
                 </span>
                 <button
                   type="button"
-                  onClick={() =>
-                    setForm((prev) => ({ ...prev, email: account.email }))
-                  }
-                  className="font-mono text-accent hover:underline cursor-pointer"
+                  onClick={() => {
+                    setForm({
+                      email: account.email,
+                      password: account.password,
+                    });
+                    if (error) {
+                      setError("");
+                    }
+                  }}
+                  className="font-mono text-right text-accent hover:underline cursor-pointer"
                 >
-                  {account.email}
+                  {account.email} / {account.password}
                 </button>
               </li>
             ))}
